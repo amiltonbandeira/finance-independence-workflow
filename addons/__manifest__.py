@@ -6,7 +6,10 @@
         """
             
         """,
-    "dependency": [],
+    "depends": ["base", "web"],
+    "data": [
+        "views/main_financial_independency_workflow.xml",
+    ],
     "author": "Amilton Bandeira",
     "installable": True,
     "application": True,
