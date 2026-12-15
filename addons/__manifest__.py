@@ -1,7 +1,7 @@
 {
     "name": "Financial Independecy Workflow",
     "summary": "A module to help you deal with finance independency",
-    "version": "0.1",
+    'version': '19.0.1.0.0',
     "description":
         """
             
